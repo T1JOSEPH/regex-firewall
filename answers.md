@@ -19,3 +19,14 @@ Result:
 
 Explanation:
 The group (DROP|REJECT) uses alternation to match either DROP or REJECT. Spaces are included around the group so the regex matches the action field only and not those letters appearing elsewhere in the line.
+
+## Task 3
+
+Command:
+grep -E -c ' 11\.' firewall.log
+
+Result:
+<numero que te salga>
+
+Explanation:
+The expression 11\. matches source IP addresses that begin with 11. The dot is escaped with \. so it is treated as a literal dot instead of matching any character.
