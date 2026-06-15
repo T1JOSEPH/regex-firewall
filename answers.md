@@ -52,3 +52,14 @@ Result:
 
 Explanation:
 The command uses capture groups to extract the date, action and protocol fields. The substitution rebuilds the line with backreferences \1, \3 and \4, and head -5 shows only the first five results.
+
+## Task 6
+
+Command:
+grep -E -c ' ACCEPT TCP .* 80 [0-9]+$' firewall.log
+
+Result:
+<TU_RESULTADO>
+
+Explanation:
+The regex matches events where the action field is ACCEPT, the protocol field is TCP, and the destination port is 80. The end anchor ensures that port 80 is matched in the destination-port position before the size field.
