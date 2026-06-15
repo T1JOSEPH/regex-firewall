@@ -41,3 +41,14 @@ Result:
 
 Explanation:
 The expression [0-9]{7} matches exactly seven digits and the $ anchor forces the match to occur at the end of the line. This identifies events whose size field contains seven digits.
+
+## Task 5
+
+Command:
+sed -E 's/^([0-9-]+) ([0-9:]+) ([A-Z]+) ([A-Z]+).*/\1 \3 \4/' firewall.log | grep -E '^[0-9]' | head -5
+
+Result:
+<las 5 líneas que te salgan>
+
+Explanation:
+The command uses capture groups to extract the date, action and protocol fields. The substitution rebuilds the line with backreferences \1, \3 and \4, and head -5 shows only the first five results.
