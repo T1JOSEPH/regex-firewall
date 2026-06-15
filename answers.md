@@ -30,3 +30,14 @@ Result:
 
 Explanation:
 The expression 11\. matches source IP addresses that begin with 11. The dot is escaped with \. so it is treated as a literal dot instead of matching any character.
+
+## Task 4
+
+Command:
+grep -E -c '[0-9]{7}$' firewall.log
+
+Result:
+<numero que te salga>
+
+Explanation:
+The expression [0-9]{7} matches exactly seven digits and the $ anchor forces the match to occur at the end of the line. This identifies events whose size field contains seven digits.
